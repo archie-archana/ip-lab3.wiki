@@ -47,6 +47,9 @@ The file was last modified at the server on 07 Aug 2023 09:22:27 GMT
   -- The raw data appears to match up exactly with what is shown in the packet-listing window
 
 
+***
+
+
 ## 2.
 
 ![image](https://github.com/archie-archana/ip-lab3/assets/140914702/d5a9b193-1b3c-45c2-be7e-89b8e73752f2)
@@ -77,6 +80,9 @@ we got  - HTTP/1.1 304 Not Modified
 ![image](https://github.com/archie-archana/ip-lab3/assets/140914702/57f1ed5c-a400-4f92-ad44-c31350e37c64)
 
 
+***
+
+
 ## 3.
 
 3.12.How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights
@@ -104,6 +110,9 @@ we got  - HTTP/1.1 304 Not Modified
 ![image](https://github.com/archie-archana/ip-lab3/assets/140914702/b8be3e5f-1a26-416b-bde9-6894dff4a216)
 
 
+***
+
+
 ### 4.
 
 ![image](https://github.com/archie-archana/ip-lab3/assets/140914702/0aae8498-65cd-4de7-92f0-06188247ac87)
@@ -111,7 +120,11 @@ we got  - HTTP/1.1 304 Not Modified
 
 4.16. What is the server’s response (status code and phrase) in response to the initial HTTP GET message from your browser?
 
+
 --  Status code - 401. Phrase - Unauthorized  
+
+![image](https://github.com/archie-archana/ip-lab3/assets/140914702/461c3961-ee53-49be-9c7f-678a7aa04cf1)
+
 
 4.17. When your browser sends the HTTP GET message for the second time, what new field is included in the HTTP GET message?
 
