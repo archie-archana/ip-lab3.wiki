@@ -52,11 +52,69 @@ The file was last modified at the server on 07 Aug 2023 09:22:27 GMT
 ![image](https://github.com/archie-archana/ip-lab3/assets/140914702/d5a9b193-1b3c-45c2-be7e-89b8e73752f2)
 
 
-2.1.Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET?
+2.8.Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET?
 
     -- NO
 
-2.2.Inspect the contents of the server response. Did the server explicitly return the contents of the file? How can you tell?
+2.9.Inspect the contents of the server response. Did the server explicitly return the contents of the file? How can you tell?
 
   --Yes the server explicitly return the contents of the file
 ![image](https://github.com/archie-archana/ip-lab3/assets/140914702/069c94e4-efe2-440e-8eed-1867290e7015)
+
+
+2.10.Now inspect the contents of the second HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE:” line in the HTTP GET? What information follows the “IF-MODIFIED- SINCE:” header?
+
+-- If-Modified-Since: Mon, 07 Aug 2023 05:59:01 GMT
+
+![image](https://github.com/archie-archana/ip-lab3/assets/140914702/0e49a51c-9bd7-4218-a56c-552832b581d0)
+
+2.11.What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s contents? Explain.
+
+
+
+we got  - HTTP/1.1 304 Not Modified 
+
+![image](https://github.com/archie-archana/ip-lab3/assets/140914702/57f1ed5c-a400-4f92-ad44-c31350e37c64)
+
+
+## 3.
+
+3.12.How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights
+
+-- browser sent only 1 HTTP GET request messages.The packet that contained the GET message was packet number 167.
+
+![image](https://github.com/archie-archana/ip-lab3/assets/140914702/d097f1ba-7ff1-423b-ae85-573e5c25e837)
+
+
+3.13. Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request?
+
+--The packet that contains the status code and phrase which server sent in response to GET message was packet number 906
+
+
+![image](https://github.com/archie-archana/ip-lab3/assets/140914702/cef751d7-7f21-4fa8-af2c-11247e8b9987)
+
+
+3.14. What is the status code and phrase in the response?
+
+--The code and phrase in the response was 200 OK.
+
+3.15. How many data-containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights?
+
+
+![image](https://github.com/archie-archana/ip-lab3/assets/140914702/b8be3e5f-1a26-416b-bde9-6894dff4a216)
+
+
+### 4.
+
+![image](https://github.com/archie-archana/ip-lab3/assets/140914702/0aae8498-65cd-4de7-92f0-06188247ac87)
+
+
+4.16. What is the server’s response (status code and phrase) in response to the initial HTTP GET message from your browser?
+
+--  Status code - 401. Phrase - Unauthorized  
+
+4.17. When your browser sends the HTTP GET message for the second time, what new field is included in the HTTP GET message?
+
+-- "Authorization" field got included in the HTTP.
+
+![image](https://github.com/archie-archana/ip-lab3/assets/140914702/d287bce0-b637-4c83-a6d5-27ad4f10070f)
