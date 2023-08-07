@@ -7,6 +7,8 @@
 
 
 1.1. Is your browser running HTTP version 1.0 or 1.1? What version of HTTP is the server running?
+
+
     --Browser is running on HTTP version 1.1.
     --The server runs on HTTP version 1.1
 
@@ -59,9 +61,15 @@ The file was last modified at the server on 07 Aug 2023 09:22:27 GMT
 
     -- NO
 
+![image](https://github.com/archie-archana/ip-lab3/assets/140914702/d5a9b193-1b3c-45c2-be7e-89b8e73752f2)
+
+
+
+
 2.9.Inspect the contents of the server response. Did the server explicitly return the contents of the file? How can you tell?
 
   --Yes the server explicitly return the contents of the file
+
 ![image](https://github.com/archie-archana/ip-lab3/assets/140914702/069c94e4-efe2-440e-8eed-1867290e7015)
 
 
@@ -94,8 +102,11 @@ we got  - HTTP/1.1 304 Not Modified
 
 3.13. Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request?
 
---The packet that contains the status code and phrase which server sent in response to GET message was packet number 906
+--The packet that contains the status code and phrase which server sent in response to GET message was
 
+   packet number 906
+
+   Phrase : 304 Not Modified
 
 ![image](https://github.com/archie-archana/ip-lab3/assets/140914702/cef751d7-7f21-4fa8-af2c-11247e8b9987)
 
