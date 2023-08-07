@@ -117,6 +117,7 @@ we got  - HTTP/1.1 304 Not Modified
 
 3.15. How many data-containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights?
 
+ -- 4 data-containing TCP segments were needed to carry the single HTTP response
 
 ![image](https://github.com/archie-archana/ip-lab3/assets/140914702/b8be3e5f-1a26-416b-bde9-6894dff4a216)
 
